@@ -591,3 +591,67 @@ Extra keywords to drop in: social norms, social pressure, situational factors, h
 | One weakness of the social approach | Ethnocentric: most studies used one culture, so findings may not apply elsewhere |
 | Individual vs situational debate | Social approach leans situational (Piliavin, Milgram); Perry shows both (empathy is individual, who approaches is situational) |
 | Nature vs nurture | Learning approach is nurture (blank slate); the social approach is also environmental |
+
+## 7. Gaps found in past papers
+
+I checked four Cambridge 9990 Paper 1 mark schemes and the March 2026 question paper (sources at the end). Everything below is **tested but missing or thin in your slides**. The mark schemes also say what examiners do not credit, so it is worth learning.
+
+### Piliavin: extra points
+
+| Question seen | What earns marks |
+| --- | --- |
+| Background (4 to 5 marks) | 1) Kitty Genovese murder, where several witnesses reportedly did not help. 2) Latane and Darley proposed the bystander effect and diffusion of responsibility from lab studies. 3) Lab studies found help gets less likely as group size grows. 4) Piliavin wanted to test this in a field setting with high ecological validity: a moving subway train that people could not easily leave |
+| Two features of the models (2) | White, male, aged about 24 to 29, casually dressed, Columbia University students |
+| Result on time taken to help (2) | Ill victim helped faster than the drunk victim; groups of 7 helped faster than groups of 3. Needs a clear comparison for 2 marks |
+| Result on leaving the critical area (2) | People were more likely to leave when the victim was drunk (than ill), when the victim was Black (than White), and when no help came within 70 seconds. Quote numbers for credit: 20% of trials |
+
+### Milgram: extra points
+
+| Question seen | What earns marks |
+| --- | --- |
+| Describe the learning task (5) | Experimenter read word pairs to the learner. Then read one word with four possible partner words. The learner chose by pressing one of four switches, and the answer lit up one of four quadrants on the answer box |
+| 10-mark evaluation | One required point each time, so be ready for **reliability** (same story, generator, prods, scripted), **validity** (controlled lab, genuine stress shows they believed it) and **sampling** (all male, one area, volunteers). Also ready: ethics (distress, deception, prods against withdrawal) and mundane realism |
+
+To get Level 4 (top band) you need four in-depth, study-specific points. Generic points score low.
+
+### Perry: extra points
+
+| Question seen | What earns marks |
+| --- | --- |
+| How oxytocin was received (3) | Self-administered, 24 international units in 250 ml, given as nasal drops with a dropper, 3 drops in each nostril, in the experimenter's presence |
+| Control substance (1) | **Saline**. 'Placebo' is also accepted, but a placebo pill or injection is not |
+| How the computer test could end (2) | Figures collided, or the 3-second limit passed (or the figure reached the centre), or the participant pressed the spacebar before they collided |
+| Ethical weakness (2) | Must link to **stress**: minimising harm (stress as the figure approached) or deception (stress from thinking they would speak with someone later). Not credited: deception about oxytocin versus placebo, no debriefing, no informed consent |
+| One strength (2) | Name it and give a study example: double-blind, or the 45-minute wait for oxytocin levels to stabilise, or standardised computer procedure |
+
+### Saavedra and Silverman: extra points
+
+| Question seen | What earns marks |
+| --- | --- |
+| Features of the sample (2 to 3, one each) | Aged 9; Hispanic-American; met DSM-IV criteria for a specific phobia; attended with his mother (referred by her to the programme); symptoms for 4 years from age 5; did not meet OCD criteria. 'A boy' or 'phobia of buttons' alone is not credited |
+| Weakness of the sample (2) | Low generalisability, explained in context: one 9-year-old Hispanic boy with one phobia, so it may not apply to girls, adults, other cultures or other phobias |
+| One other aim (2) | Investigate classical conditioning or evaluative learning in his phobia, or test whether exposure helps, or whether positive reinforcement helps. Not credited if the aim is about disgust |
+| Cause of phobia (4) | Age 5, about 4 years before the study; art project; ran out of buttons; sent to the front for more from a large bowl on the teacher's desk; hand slipped or bowl knocked, and buttons fell on him |
+| Change in distress for imagining hugging his mother in a buttoned shirt (2) | Ratings fell across sessions (the mark scheme example: 7 to 4 to 3); biggest drop was between sessions 1 and 2. Two correct data points get full marks |
+| Ethical everyday application (2) | One mark for the application (imagery exposure therapy, or involving a parent in positive reinforcement) and one for how it would be done |
+| Weakness (2) | Low generalisability, or ethics (distress rose in some scenarios) |
+
+### Debate and approach questions: definitions to learn
+
+- **Individual explanation:** behaviour is due to the person's own characteristics (personality, traits, biology, personal experience).
+- **Situational explanation:** behaviour is due to external circumstances (setting, other people, authority, environment).
+- **Outline the debate (4):** define both sides, then give one example of each from the study you are asked about. Examples from your studies: Milgram, situational = Yale, coat, prods; individual = 35% refused. Piliavin, situational = train and victim type; individual = women helped less, 20% left. Perry, individual = empathy level; situational = friend vs stranger approaching. Saavedra, situational = buttons falling in class; individual = avoidant coping style.
+- **Approach assumption with an example (3 to 4):** 1 to 2 marks for stating the assumption, then 1 to 2 for an explicit example from the study. Do not stop at the assumption.
+- **Ethics 'explain whether it was broken' questions (2):** say yes or no, then give the evidence from the study. 'Explain how confidentiality was followed' needs the evidence too (Milgram and Piliavin were anonymous; Saavedra reported only age and ethnicity).
+- **Compare two studies (8):** one similarity and one difference. Some questions ban topics (for example, 'not sample or approach'), so have method, setting, data type, ethics and design ready.
+
+### What your notes do not cover
+
+The real papers also ask about studies outside your four, for example Bandura, Baron-Cohen, Andrade, Holzel, Pozzulo, Fagen and Hassett, and the biological approach. Your slides and practice paper only cover Piliavin, Milgram, Perry and Saavedra and Silverman, so I assumed your mid-term is limited to those. If it includes others, send me the material.
+
+### Sources
+
+- [Cambridge 9990 Paper 12, March 2026 mark scheme](https://www.exampaperspractice.co.uk/wp-content/uploads/Cambridge_9990_12_March_2026_Mark_Scheme.pdf.pdf) and [question paper](https://www.exampaperspractice.co.uk/wp-content/uploads/9990-Psychology-March-2026-Question-Paper-12.pdf.pdf)
+- [November 2024 (v1) mark scheme](<https://pmt.physicsandmathstutor.com/download/Psychology/A-level/Past-Papers/CIE/Paper-1/November%202024%20(v1)%20MS%20-%20Paper%201%20CAIE%20Psychology%20A-level.pdf>)
+- [June 2025 (v1) mark scheme](<https://pmt.physicsandmathstutor.com/download/Psychology/A-level/Past-Papers/CIE/Paper-1/June%202025%20(v1)%20MS%20-%20Paper%201%20CAIE%20Psychology%20A-level.pdf>)
+- [November 2023 (v2) mark scheme](<https://pmt.physicsandmathstutor.com/download/Psychology/A-level/Past-Papers/CIE/Paper-1/November%202023%20(v2)%20MS%20-%20Paper%201%20CAIE%20Psychology%20A-level.pdf>)

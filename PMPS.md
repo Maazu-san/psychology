@@ -533,3 +533,61 @@ Two strengths, two weaknesses: **point, evidence from the study, why it matters 
 - **Perry, experimental design:** repeated measures means no participant variables and fewer participants; weakness is order effects, which counterbalancing addressed.
 - **Piliavin, observations:** covert observation means no demand characteristics (strength); observers may be biased or subjective, and it invades privacy (weakness).
 - **Milgram, data:** both quantitative and qualitative data allows objective comparison and depth (strength); qualitative comments are subjective, and quantitative voltage tells you what, not why (weakness).
+
+## 6. The approaches: social and learning
+
+The syllabus puts Piliavin, Milgram and Perry in the **social approach**, and Saavedra and Silverman in the **learning approach**. Assumptions below follow the [Cambridge International syllabus](https://www.cambridgeinternational.org/Images/744686-2028-2030-syllabus.pdf) (the 2028 to 2030 edition; I could not open the current one, so check the wording against your teacher's notes).
+
+### Social approach: assumptions (learn these two)
+
+1. **Behaviour, thoughts and emotions are shaped by social contexts, social environments and groups.** (Situation and groups matter more than the individual.)
+2. **They are also influenced by the actual, implied or imagined presence of others.** (Other people do not even need to be there.)
+
+Extra keywords to drop in: social norms, social pressure, situational factors, holistic.
+
+| Study | How it shows each assumption |
+| --- | --- |
+| Piliavin | Social context: the subway, and the presence of others and a model helper changed whether people helped. Presence of others: group size, and the model's help affected the response |
+| Milgram | Social context: a prestigious Yale lab, authority figure in a coat, prods. Presence of an authority: obedience rose with the authority's orders |
+| Perry | Social context: the preferred distance depended on who was approaching (friend, stranger, authority, ball) and on the person's social trait (empathy). Implied presence of others: the participants imagined meeting another person in the room task |
+
+**Social approach: strengths and weaknesses**
+
+- Strength: reveals unwritten social norms (like personal space distances, or obedience). Holistic: considers the whole social situation, not one part.
+- Strength: real-world application (educating people about bystander intervention, standing up to authority).
+- Weakness: ethnocentric, because much of the research uses one culture (Piliavin in New York, Milgram in Connecticut, Perry in Israel).
+- Weakness: ethical issues (deception, harm), and it can underplay individual differences and biology.
+
+### Learning approach: assumptions (learn these two)
+
+1. **People start life as a blank slate (tabula rasa): experiences and interactions with the environment shape behaviour, in ways that can be directly observed.** (Nurture, not nature.)
+2. **Learning occurs through classical conditioning, operant conditioning and social learning, which can be understood using the stimulus-response model.**
+
+| Study | How it shows each assumption |
+| --- | --- |
+| Saavedra and Silverman | Blank slate: the boy was not born afraid; the bowl of buttons falling on him at age 5 taught the fear and disgust. Conditioning: classical (evaluative learning: buttons became disgusting), operant (avoidance reinforced; treatment by rewarded exposure). Observable: researchers watched his approach to buttons and rated distress |
+
+**Learning approach: strengths and weaknesses**
+
+- Strength: objective and measurable, as it focuses on observable behaviour, so research is controlled and replicable.
+- Strength: practical therapies (exposure, reinforcement) that work, as shown by the 6 and 12 month follow-ups.
+- Weakness: reductionist, because it explains complex behaviour through simple stimulus-response links.
+- Weakness: assumes a blank slate and ignores biology and genes (nature), and may ignore thoughts and feelings.
+
+### Your three learning theories (from your handout)
+
+| Theory | One-line definition | Key terms |
+| --- | --- | --- |
+| Classical conditioning (Pavlov) | Learning by association of two stimuli | Neutral stimulus + unconditioned stimulus gives unconditioned response; afterwards the conditioned stimulus alone gives the conditioned response |
+| Operant conditioning (Skinner) | Learning by consequences | Positive reinforcement adds something pleasant; negative reinforcement removes something unpleasant (both increase behaviour); positive punishment adds something unpleasant, negative punishment removes something pleasant (both decrease behaviour) |
+| Social learning theory (Bandura) | Learning by observing and copying others | Four mediational processes: attention, retention, reproduction, motivation |
+
+### Other likely 'approach' questions
+
+| Question | Answer |
+| --- | --- |
+| Identify one assumption of the social approach (1 to 2) | Behaviour is shaped by social contexts and groups; or is influenced by the actual, implied or imagined presence of others |
+| Explain how a study fits the social approach (2 to 4) | Name the assumption, then use evidence: Milgram, 65% obeyed an authority in a Yale lab, so the situation and the authority's presence shaped behaviour |
+| One weakness of the social approach | Ethnocentric: most studies used one culture, so findings may not apply elsewhere |
+| Individual vs situational debate | Social approach leans situational (Piliavin, Milgram); Perry shows both (empathy is individual, who approaches is situational) |
+| Nature vs nurture | Learning approach is nurture (blank slate); the social approach is also environmental |
